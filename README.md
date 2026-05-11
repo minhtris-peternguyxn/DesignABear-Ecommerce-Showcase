@@ -32,7 +32,7 @@
 | Repository | Description / Mô tả | Link |
 |:-----------|:---------------------|:-----|
 | 🧸 **E-commerce Backend** | This repository / Repo hiện tại | You are here ✨ |
-| 🤖 **SmartBear IoT Server** | AI-powered smart toy backend / Backend gấu thông minh tích hợp AI | [Coming Soon / Sẽ cập nhật](#) |
+| 🤖 **SmartBear IoT Server** | AI-powered smart toy backend / Backend gấu thông minh tích hợp AI | [DesignABear-SmartBearServer-Showcase](https://github.com/minhtris-peternguyxn/DesignABear-SmartBearServer-Showcase) |
 | 📱 **Mobile App** | Flutter mobile application / Ứng dụng di động Flutter | [Coming Soon / Sẽ cập nhật](#) |
 
 ---
