@@ -20,6 +20,23 @@ namespace DesignABear.WebAPI
         {
             var builder = WebApplication.CreateBuilder(args);
 
+            // Load external secrets file if it exists
+            var searchPaths = new[]
+            {
+                Path.Combine(builder.Environment.ContentRootPath, "dab_ecommerce.appsettings.secrets.json"),
+                Path.Combine(builder.Environment.ContentRootPath, "..", "dab_ecommerce.appsettings.secrets.json"),
+                Path.Combine(builder.Environment.ContentRootPath, "..", "..", "dab_ecommerce.appsettings.secrets.json")
+            };
+
+            foreach (var path in searchPaths)
+            {
+                if (File.Exists(path))
+                {
+                    builder.Configuration.AddJsonFile(path, optional: true, reloadOnChange: true);
+                    break; // Ưu tiên file tìm thấy đầu tiên
+                }
+            }
+
             // Clear default claim mapping to keep JWT claim names as is (e.g. "id")
             System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.DefaultInboundClaimTypeMap.Clear();
 
@@ -244,6 +261,8 @@ namespace DesignABear.WebAPI
                     logger.LogWarning(ex, "[Cache] Failed to warm up cache during startup.");
                 }
             }
+
+            app.MapGet("/api/health", () => Results.Ok(new { status = "Healthy", timestamp = DateTime.UtcNow }));
 
             app.Run();
         }

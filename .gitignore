@@ -32,6 +32,8 @@ project.fragment.lock.json
 # ========================
 appsettings.Production.json
 appsettings.Staging.json
+appsettings.secrets.json
+dab_ecommerce.appsettings.secrets.json
 *.pfx
 *.publishsettings
 
