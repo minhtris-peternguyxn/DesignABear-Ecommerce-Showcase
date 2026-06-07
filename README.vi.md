@@ -189,6 +189,7 @@ dotnet run --project DesignABear.WebAPI
 | Tài nguyên | Đường dẫn |
 |:-----------|:----------|
 | 🌐 **Website Demo Trực Tuyến** | [designabear.shop](https://designabear.shop) (Mật khẩu: `minhtri10504`) |
+| 📑 **Tài Liệu Dự Án (Báo Cáo, Demo, Hình Ảnh)** | [Thư mục Google Drive](https://drive.google.com/drive/folders/1HyvJ_ja7P2BdN88A7oy6Hs2fxi4oRyQE?usp=sharing) |
 | 🧸 **E-commerce Backend** | [README.md](./README.md) (Bản Tiếng Anh) |
 | 🤖 **SmartBear IoT Server** | [DesignABear-SmartBearServer-Showcase](https://github.com/minhtris-peternguyxn/DesignABear-SmartBearServer-Showcase) |
 | 📱 **Mobile App** | [DesignABear-SmartBearMobileApp-Showcase](https://github.com/minhtris-peternguyxn/DesignABear-SmartBearMobileApp-Showcase) |

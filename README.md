@@ -189,6 +189,7 @@ dotnet run --project DesignABear.WebAPI
 | Resource | Link |
 |:---------|:-----|
 | 🌐 **Live Demo Website** | [designabear.shop](https://designabear.shop) (Password: `minhtri10504`) |
+| 📑 **Project Assets (Report, Demo, Images)** | [Google Drive Folder](https://drive.google.com/drive/folders/1HyvJ_ja7P2BdN88A7oy6Hs2fxi4oRyQE?usp=sharing) |
 | 🧸 **E-commerce Backend** | This repository (English Version) |
 | 🤖 **SmartBear IoT Server** | [DesignABear-SmartBearServer-Showcase](https://github.com/minhtris-peternguyxn/DesignABear-SmartBearServer-Showcase) |
 | 📱 **Mobile App** | [DesignABear-SmartBearMobileApp-Showcase](https://github.com/minhtris-peternguyxn/DesignABear-SmartBearMobileApp-Showcase) |
