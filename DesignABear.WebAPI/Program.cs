@@ -25,7 +25,8 @@ namespace DesignABear.WebAPI
             {
                 Path.Combine(builder.Environment.ContentRootPath, "dab_ecommerce.appsettings.secrets.json"),
                 Path.Combine(builder.Environment.ContentRootPath, "..", "dab_ecommerce.appsettings.secrets.json"),
-                Path.Combine(builder.Environment.ContentRootPath, "..", "..", "dab_ecommerce.appsettings.secrets.json")
+                Path.Combine(builder.Environment.ContentRootPath, "..", "..", "dab_ecommerce.appsettings.secrets.json"),
+                "/etc/secrets/dab_ecommerce.appsettings.secrets.json"
             };
 
             foreach (var path in searchPaths)
